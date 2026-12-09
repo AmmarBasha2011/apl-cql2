@@ -1,20 +1,20 @@
 {
-  "name": "cql2",
-  "package": "cql2",
-  "version": "1.0.0",
-  "title": "مكتبة cql2 — مكتبة cql2 للغة APL للغة APL",
-  "description": "مكتبة cql2 للغة APL. كلمات عربية للغة APL تلف حزمة cql2.",
-  "entry": "cql2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cql2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cql2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cql2"
+ "name": "cql2",
+ "package": "cql2",
+ "version": "1.0.0",
+ "title": "مكتبة cql2 للغة APL",
+ "description": "مكتبة cql2 للغة APL. كلمات عربية للغة APL تلف حزمة cql2.",
+ "entry": "cql2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cql2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cql2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cql2"
 }
