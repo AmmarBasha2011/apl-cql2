@@ -3,7 +3,7 @@
  "package": "cql2",
  "version": "1.0.0",
  "title": "مكتبة cql2 للغة APL",
- "description": "مكتبة cql2 للغة APL. كلمات عربية للغة APL تلف حزمة cql2.",
+ "description": "تحليل لغة الاستعلام CQL2 والتحقق منها بأسماء عربية: من نص أو JSON، ومعالجة الأخطاء.",
  "entry": "cql2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
